@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Performance Prediction</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="container">
+
+<h1>Student Performance Prediction</h1>
+
+<p class="subtitle">Predict Final Marks using Machine Learning</p>
+
+<form action="/predict" method="post">
+
+<div class="form-group">
+<label>Study Time (Hours)</label>
+<input type="number" name="studytime" required>
+</div>
+
+<div class="form-group">
+<label>First Period Marks (G1)</label>
+<input type="number" name="g1" required>
+</div>
+
+<div class="form-group">
+<label>Second Period Marks (G2)</label>
+<input type="number" name="g2" required>
+</div>
+
+<div class="form-group">
+<label>Absences</label>
+<input type="number" name="absences" required>
+</div>
+
+<button type="submit">Predict Marks</button>
+
+</form>
+
+{% if prediction_text %}
+<div class="result">
+<h2>{{ prediction_text }}</h2>
+</div>
+{% endif %}
+
+<br>
+
+<a href="/visualization" class="viz-btn">View Visualizations</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Student Data Visualization</title>
+</head>
+
+<body style="text-align:center">
+
+<h1>Student Performance Visualizations</h1>
+
+<h3>Study Time vs Final Marks</h3>
+<img src="{{ url_for('static', filename='studytime_vs_marks.png') }}" width="600">
+
+<h3>G1 vs Final Marks</h3>
+<img src="{{ url_for('static', filename='g1_vs_marks.png') }}" width="600">
+
+<h3>G2 vs Final Marks</h3>
+<img src="{{ url_for('static', filename='g2_vs_marks.png') }}" width="600">
+
+<h3>Absences vs Final Marks</h3>
+<img src="{{ url_for('static', filename='absences_vs_marks.png') }}" width="600">
+
+<h3>Correlation Heatmap</h3>
+<img src="{{ url_for('static', filename='heatmap.png') }}" width="600">
+
+<br><br>
+
+<a href="/">Back to Prediction Page</a>
+
+</body>
+</html>
